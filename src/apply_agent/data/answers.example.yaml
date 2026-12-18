@@ -1,0 +1,52 @@
+# answers.yaml - every question that is NOT about who you are.
+#
+# Forms ask dozens of these: salary, relocation, "how did you hear", start date,
+# background-check consent. An agent may only answer one if you decided it here.
+# Anything missing stops the agent with BLOCKED-NEEDS-ANSWER and the exact question,
+# so you can add the answer once and every future application uses it.
+#
+# Personal data. Never commit this file.
+
+# Answers you have decided. Values are matched loosely ("Yes" matches "Yes, I am").
+decided:
+  us_citizen: "Yes"
+  age_18_or_over: "Yes"
+  previously_employed_here: "No"
+  related_to_employee: "No"
+  security_clearance: "No"
+  felony_or_criminal_history: "No"
+  willing_to_relocate: "Yes"
+  available_start_date: "05/18/2027"
+  consent_background_check: "Yes"
+  consent_electronic_signature: "Yes"
+  drivers_license: "Yes"
+
+# Questions where any truthful option is fine (the agent may pick whatever the form offers).
+any:
+  how_did_you_hear: true
+
+# Questions you have NOT decided yet. The agent stops and asks you.
+ask:
+  salary_expectation: true
+  hourly_rate_expectation: true
+  willing_to_travel: true
+  skill_ratings: true
+
+# Questions an agent must NEVER answer, even if a value is known.
+never:
+  ssn_or_national_id: true
+  date_of_birth: true
+
+# Essays you wrote and approved. The agent pastes them WORD FOR WORD or not at all.
+approved_free_text:
+  why_this_company: >-
+    Replace this with a short paragraph you actually wrote about what you want from
+    an internship. Keep it company-neutral: the agent may not add a company name.
+  outside_the_classroom: >-
+    Replace this with a short paragraph about something you learned on your own.
+
+# Maps common essay prompts (a substring of the question, lowercase) to a slug above.
+routing:
+  "why do you want": why_this_company
+  "why are you interested": why_this_company
+  "outside of the classroom": outside_the_classroom

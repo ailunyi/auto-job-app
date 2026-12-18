@@ -1,0 +1,38 @@
+# Generated LaTeX/PDF artifacts
+build/
+*.aux
+*.log
+*.out
+*.pdf
+
+# Local app/runtime data
+.env
+.env.*
+.venv/
+__pycache__/
+node_modules/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private, PII-containing resume source and any user-specific inputs
+.private/
+
+# apply-agent: personal job-search data. Keep your job-search folder OUTSIDE this repo;
+# these rules are a second line of defence if someone runs `apply-agent init` here.
+profile.yaml
+answers.yaml
+jobs.csv
+.apply/
+*_review.txt
+*_check.json
+mcp_w*.json
+!scripts/mcp_w*.example.json
+resumes/
+.codex/
+.hermes-tmp*/
+**/.hermes-tmp*/
+.pytest_cache/

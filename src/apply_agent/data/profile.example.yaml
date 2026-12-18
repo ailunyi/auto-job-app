@@ -1,0 +1,73 @@
+# profile.yaml - WHO YOU ARE. Everything an agent may type about you comes from here.
+#
+# This file holds personal data. `apply-agent init` adds it to .gitignore. Never
+# commit it, never paste it into an issue. Replace every value below with your own.
+
+identity:
+  first_name: Jordan
+  last_name: Rivera
+  email: jordan.rivera@example.com
+  phone: "(555) 010-0000"
+  links:
+    github: https://github.com/your-username
+    linkedin: https://www.linkedin.com/in/your-handle
+  # One or more addresses. The validator accepts any of them.
+  addresses:
+    - {line: "1 Main St", city: Springfield, state: ST, zip: "00000", country: United States}
+
+education:
+  school: Example State University
+  school_aliases: []            # other spellings a dropdown may use, lowercase
+  degree: Bachelor of Science
+  degree_level: bachelor        # bachelor | master | phd
+  # Field of Study checks: MUST contain all of these words, SHOULD contain these
+  # (a partial match is a warning), and must NEVER contain these (e.g. a minor).
+  field_of_study_must_contain: [computer]
+  field_of_study_should_contain: [computer science]
+  field_of_study_forbidden: []
+  gpa: 3.60                     # the validator never lets an agent round this UP
+  start_year: 2024
+  end_year: 2028                # expected graduation year
+
+work_authorization:
+  authorized: yes               # legally authorized to work in the country you apply in
+  needs_sponsorship: no         # now or in the future
+
+# Self-identification. Use the wording you want an agent to look for; `|` separates
+# acceptable words. Set a key to "decline" to let the agent pick "Decline to answer".
+eeo:
+  gender: decline
+  race: decline
+  veteran: no
+  disability: no
+
+# PAID positions only. These are the only rows allowed in a work-history section.
+# `match` is a regex for how the company name may appear on a form (lowercase).
+# `titles`: acceptable title fragments. end: "present" for a current role.
+jobs:
+  - company: Acme Analytics
+    match: "acme"
+    titles: [software engineer intern]
+    start: 05/2026
+    end: 08/2026
+    description: >-
+      Built a retrieval service in Python that indexed 300+ internal documents for a
+      support chatbot, serving 40+ support agents and cutting average lookup time 45%.
+
+# Words that must NEVER appear in a work-history row: clubs, side projects, unpaid
+# research, competitions. Resume parsers love to turn these into fake jobs.
+not_employment: [campus events map, robotics team, hackathon]
+
+# Your resume files. `use_for`: words in a ROLE TITLE that select this resume.
+# The first match wins; `default: true` is used when nothing matches.
+resumes:
+  - file: Resume_SWE.pdf
+    path: ./resumes/Resume_SWE.pdf
+    default: true
+  - file: Resume_ML.pdf
+    path: ./resumes/Resume_ML.pdf
+    use_for: [machine learning, " ml", " ai", research, data scien]
+
+# The oldest real date anywhere in your history. A date older than this on a form is
+# treated as fabricated (agents have invented "date obtained 06/15/2006").
+earliest_real_year: 2020

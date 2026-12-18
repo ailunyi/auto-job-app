@@ -1,0 +1,308 @@
+schema_version: 1
+source_file: .private/my-resume-source.tex
+source_policy: "Fictional example candidate. Every name, school, employer and number here is invented for demonstration and tests."
+owner:
+  name: "Jordan Rivera"
+  email: "jordan.rivera@example.com"
+  phone: null
+  citizenship: null
+  links: []
+
+education:
+  - entry_id: edu-state-u
+    kind: education
+    title: "Bachelor of Science, Computer Science"
+    organization: Example State University
+    location: "Springfield, ST"
+    start: null
+    end: "2028-05"
+    degree: "Bachelor of Science, Computer Science"
+    gpa: "3.60"
+    coursework: [Machine Learning, Data Structures & Algorithms, Operating Systems, Linear Algebra]
+    awards: ["Dean's List (2025)", "Regional Hackathon Winner (2024)"]
+    bullets: []
+    tags: [computer-science]
+
+experiences:
+  - entry_id: exp-acme
+    kind: experience
+    title: "Software Engineer Intern -- Search Platform"
+    organization: "Acme Analytics"
+    location: "Austin, TX"
+    start: "2026-05"
+    end: "2026-08"
+    role: "Software Engineer Intern -- Search Platform"
+    tags: [python, search, rag, apis]
+    bullets:
+      - bullet_id: bul-acme-1
+        text: "Built a retrieval service in Python that indexed 300+ internal documents for a support chatbot, serving 40+ support agents and cutting average lookup time 45%."
+        evidence_ids: [ev-acme-1]
+        quantities: [{raw: "300+ internal documents", value_min: 300, unit: documents, approximate: true}, {raw: "40+ support agents", value_min: 40, unit: support agents, approximate: true}, {raw: "45%", value_min: 45, unit: percent, approximate: false}]
+        named_entities: [Python]
+        do_not_paraphrase: false
+      - bullet_id: bul-acme-2
+        text: "Developed a FastAPI gateway exposing 12 internal tools to chat clients, adopted by 2 product teams and replacing 4 manual workflows."
+        evidence_ids: [ev-acme-2]
+        quantities: [{raw: "12 internal tools", value_min: 12, unit: tools, approximate: false}, {raw: "2 product teams", value_min: 2, unit: product teams, approximate: false}, {raw: "4 manual workflows", value_min: 4, unit: manual workflows, approximate: false}]
+        named_entities: [FastAPI]
+        do_not_paraphrase: false
+      - bullet_id: bul-acme-3
+        text: "Designed access scoping and audit logging for tool calls, and wrote evaluations for answer accuracy and retrieval quality."
+        evidence_ids: [ev-acme-3]
+        quantities: []
+        named_entities: []
+        do_not_paraphrase: false
+
+  - entry_id: exp-lab
+    kind: experience
+    title: "Undergraduate Research Assistant -- Distributed ML"
+    organization: "Example State University, Systems Lab"
+    location: "Springfield, ST"
+    start: "2025-05"
+    end: "2025-12"
+    role: "Undergraduate Research Assistant -- Distributed ML"
+    tags: [federated-learning, pytorch, research]
+    bullets:
+      - bullet_id: bul-lab-1
+        text: "Ran federated learning experiments across 6 public datasets with 8 simulated clients in PyTorch, reducing communication cost 20% at equal accuracy."
+        evidence_ids: [ev-lab-1]
+        quantities: [{raw: "6 public datasets", value_min: 6, unit: datasets, approximate: false}, {raw: "8 simulated clients", value_min: 8, unit: clients, approximate: false}, {raw: "20%", value_min: 20, unit: percent, approximate: false}]
+        named_entities: [PyTorch]
+        do_not_paraphrase: false
+      - bullet_id: bul-lab-2
+        text: "Presented results at the university undergraduate research symposium and released the experiment code as an open-source repository."
+        evidence_ids: [ev-lab-2]
+        quantities: []
+        named_entities: []
+        do_not_paraphrase: false
+
+  - entry_id: exp-cafe
+    kind: experience
+    title: "Software Developer (Part-Time)"
+    organization: "Northside Coffee Co."
+    location: "Springfield, ST"
+    start: "2024-06"
+    end: "2024-08"
+    role: "Software Developer (Part-Time)"
+    tags: [web, javascript]
+    bullets:
+      - bullet_id: bul-cafe-1
+        text: "Rebuilt the shop's online ordering page in JavaScript, raising weekly online orders from 60 to 150 over one summer."
+        evidence_ids: [ev-cafe-1]
+        quantities: [{raw: "60", value_min: 60, unit: orders, approximate: false}, {raw: "150", value_min: 150, unit: orders, approximate: false}]
+        named_entities: [JavaScript]
+        do_not_paraphrase: false
+
+projects:
+  - entry_id: proj-campus-map
+    kind: project
+    title: Campus Events Map
+    organization: Example State University
+    location: "Springfield, ST"
+    start: "2026-01"
+    end: present
+    url: "https://example.com/campus-map"
+    tags: [react, fastapi, gcp]
+    bullets:
+      - bullet_id: bul-campus-map-1
+        text: "Launched a live campus events map (React client, FastAPI on GCP); grew to 900+ users with 50 daily actives."
+        evidence_ids: [ev-campus-map-1]
+        quantities: [{raw: "900+ users", value_min: 900, unit: users, approximate: true}, {raw: "50 daily actives", value_min: 50, unit: daily actives, approximate: false}]
+        named_entities: [React, FastAPI, GCP]
+        do_not_paraphrase: false
+
+  - entry_id: proj-rl-grid
+    kind: project
+    title: Gridworld Reinforcement Learning Benchmarks
+    organization: Example State University
+    location: "Springfield, ST"
+    start: "2025-09"
+    end: "2026-05"
+    tags: [reinforcement-learning, pytorch]
+    bullets:
+      - bullet_id: bul-rl-grid-1
+        text: "Built a grid-world environment and RL baselines (DQN, PyTorch) across 3 task variants."
+        evidence_ids: [ev-rl-grid-1]
+        quantities: [{raw: "3 task variants", value_min: 3, unit: task variants, approximate: false}]
+        named_entities: [DQN, PyTorch]
+        do_not_paraphrase: false
+      - bullet_id: bul-rl-grid-2
+        text: "Compared a CNN policy against feedforward baselines and documented where each one failed."
+        evidence_ids: [ev-rl-grid-2]
+        quantities: []
+        named_entities: [CNN]
+        do_not_paraphrase: false
+
+  - entry_id: proj-plant-cv
+    kind: project
+    title: "Plant Disease Detector"
+    organization: "Personal Project"
+    location: null
+    start: "2023-09"
+    end: "2024-05"
+    tags: [computer-vision]
+    bullets:
+      - bullet_id: bul-plant-cv-1
+        text: "Trained an image classifier to flag common leaf diseases from phone photos using transfer learning and computer vision."
+        evidence_ids: [ev-plant-cv-1]
+        quantities: []
+        named_entities: []
+        do_not_paraphrase: false
+      - bullet_id: bul-plant-cv-2
+        text: "Built a small labeling tool to clean the training set and track which classes were underrepresented."
+        evidence_ids: [ev-plant-cv-2]
+        quantities: []
+        named_entities: []
+        do_not_paraphrase: false
+
+  - entry_id: proj-weather
+    kind: project
+    title: "Local Weather Forecasting"
+    organization: "University Data Science Club"
+    location: null
+    start: "2024-09"
+    end: present
+    tags: [machine-learning, time-series]
+    bullets:
+      - bullet_id: bul-weather-1
+        text: "Built machine learning models on public sensor data to forecast next-day rainfall for the club's weather dashboard."
+        evidence_ids: [ev-weather-1]
+        quantities: []
+        named_entities: []
+        do_not_paraphrase: false
+      - bullet_id: bul-weather-2
+        text: "Performed data cleaning and feature engineering on time-series sensor data to improve predictive performance."
+        evidence_ids: [ev-weather-2]
+        quantities: []
+        named_entities: []
+        do_not_paraphrase: false
+
+leadership:
+  - entry_id: lead-robotics
+    kind: leadership
+    title: University Robotics Team
+    organization: Example State University
+    location: "Springfield, ST"
+    start: "2025-01"
+    end: "2026-05"
+    role: "Software Lead"
+    tags: [robotics, leadership, simulation]
+    bullets:
+      - bullet_id: bul-robotics-1
+        text: "Led a 12-person software team; built the navigation stack, a simulation pipeline, and automated tests for the competition robot."
+        evidence_ids: [ev-robotics-1]
+        quantities: [{raw: "12-person software team", value_min: 12, unit: people, approximate: false}]
+        named_entities: []
+        do_not_paraphrase: false
+
+  - entry_id: lead-hackathon
+    kind: leadership
+    title: "Campus Hackathon -- Organizer"
+    organization: Example State University
+    location: "Springfield, ST"
+    start: "2025-08"
+    end: "2025-11"
+    role: "Event Coordination"
+    tags: [event-coordination, speaking]
+    bullets:
+      - bullet_id: bul-hackathon-1
+        text: "Coordinated a weekend hackathon with three faculty judges and 120+ participants."
+        evidence_ids: [ev-hackathon-1]
+        quantities: [{raw: "three faculty judges", value_min: 3, unit: judges, approximate: false}, {raw: "120+ participants", value_min: 120, unit: participants, approximate: true}]
+        named_entities: []
+        do_not_paraphrase: false
+
+  - entry_id: lead-tutoring
+    kind: leadership
+    title: "Coding Club -- Founder"
+    organization: "Springfield High School Coding Club"
+    location: "Springfield, ST"
+    start: "2021-09"
+    end: "2024-05"
+    role: "Curriculum, Teaching, Team Leadership"
+    tags: [teaching, leadership]
+    bullets:
+      - bullet_id: bul-tutoring-1
+        text: "Designed a club curriculum, taught 60+ members programming basics, and led teams that shipped 6 small games."
+        evidence_ids: [ev-tutoring-1]
+        quantities: [{raw: "60+ members", value_min: 60, unit: members, approximate: true}, {raw: "6 small games", value_min: 6, unit: games, approximate: false}]
+        named_entities: []
+        do_not_paraphrase: false
+      - bullet_id: bul-tutoring-2
+        text: "Organized coding nights across 3 schools and published a puzzle game with 1,500+ web plays."
+        evidence_ids: [ev-tutoring-2]
+        quantities: [{raw: "3 schools", value_min: 3, unit: schools, approximate: false}, {raw: "1,500+ web plays", value_min: 1500, unit: plays, approximate: true}]
+        named_entities: []
+        do_not_paraphrase: false
+
+  - entry_id: lead-tutorconnect
+    kind: leadership
+    title: "TutorConnect -- Co-Founder"
+    organization: TutorConnect
+    location: null
+    start: "2022-08"
+    end: "2024-12"
+    role: "Full-Stack Platform (React, Node.js/Express, PostgreSQL)"
+    tags: [full-stack, react, nodejs, postgresql, founder]
+    bullets:
+      - bullet_id: bul-tutorconnect-1
+        text: "Built a peer-tutoring platform using React, Node.js/Express, and PostgreSQL; grew to 700+ users across 9 schools."
+        evidence_ids: [ev-tutorconnect-1]
+        quantities: [{raw: "700+ users", value_min: 700, unit: users, approximate: true}, {raw: "9 schools", value_min: 9, unit: schools, approximate: false}]
+        named_entities: [React, Node.js, Express, PostgreSQL]
+        do_not_paraphrase: false
+      - bullet_id: bul-tutorconnect-2
+        text: "Recruited 25 volunteer tutors and secured a grant from 1 local foundation."
+        evidence_ids: [ev-tutorconnect-2]
+        quantities: [{raw: "25 volunteer tutors", value_min: 25, unit: tutors, approximate: false}, {raw: "1 local foundation", value_min: 1, unit: foundation, approximate: false}]
+        named_entities: []
+        do_not_paraphrase: false
+
+skills:
+  - group: Languages
+    skills: [{name: Python, evidence_ids: [ev-skill-python]}, {name: Java, evidence_ids: [ev-skill-java]}, {name: C++, evidence_ids: [ev-skill-cpp]}, {name: SQL, evidence_ids: [ev-skill-sql]}, {name: JavaScript, evidence_ids: [ev-skill-javascript]}]
+  - group: "ML & AI"
+    skills: [{name: PyTorch, evidence_ids: [ev-skill-pytorch]}, {name: NumPy, evidence_ids: [ev-skill-numpy]}, {name: Pandas, evidence_ids: [ev-skill-pandas]}, {name: "scikit-learn", evidence_ids: [ev-skill-sklearn]}, {name: RAG, evidence_ids: [ev-skill-rag]}]
+  - group: Infrastructure
+    skills: [{name: Git, evidence_ids: [ev-skill-git]}, {name: Docker, evidence_ids: [ev-skill-docker]}, {name: Linux, evidence_ids: [ev-skill-linux]}, {name: FastAPI, evidence_ids: [ev-skill-fastapi]}, {name: GCP, evidence_ids: [ev-skill-cloud]}, {name: PostgreSQL, evidence_ids: [ev-skill-postgresql]}]
+  - group: Web
+    skills: [{name: React, evidence_ids: [ev-skill-react]}, {name: Node.js, evidence_ids: [ev-skill-nodejs]}]
+
+evidence:
+  - {evidence_id: ev-acme-1, kind: note, title: "Acme resume bullet 1", body: "Built a retrieval service in Python that indexed 300+ internal documents for a support chatbot, serving 40+ support agents and cutting average lookup time 45%."}
+  - {evidence_id: ev-acme-2, kind: note, title: "Acme resume bullet 2", body: "Developed a FastAPI gateway exposing 12 internal tools to chat clients, adopted by 2 product teams and replacing 4 manual workflows."}
+  - {evidence_id: ev-acme-3, kind: note, title: "Acme resume bullet 3", body: "Designed access scoping and audit logging for tool calls, and wrote evaluations for answer accuracy and retrieval quality."}
+  - {evidence_id: ev-lab-1, kind: note, title: "Lab resume bullet 1", body: "Ran federated learning experiments across 6 public datasets with 8 simulated clients in PyTorch, reducing communication cost 20% at equal accuracy."}
+  - {evidence_id: ev-lab-2, kind: note, title: "Lab resume bullet 2", body: "Presented results at the university undergraduate research symposium and released the experiment code as an open-source repository."}
+  - {evidence_id: ev-cafe-1, kind: note, title: "Cafe resume bullet", body: "Rebuilt the shop's online ordering page in JavaScript, raising weekly online orders from 60 to 150 over one summer."}
+  - {evidence_id: ev-campus-map-1, kind: note, title: "Campus map resume bullet", body: "Launched a live campus events map (React client, FastAPI on GCP); grew to 900+ users with 50 daily actives."}
+  - {evidence_id: ev-rl-grid-1, kind: note, title: "RL benchmark bullet 1", body: "Built a grid-world environment and RL baselines (DQN, PyTorch) across 3 task variants."}
+  - {evidence_id: ev-rl-grid-2, kind: note, title: "RL benchmark bullet 2", body: "Compared a CNN policy against feedforward baselines and documented where each one failed."}
+  - {evidence_id: ev-plant-cv-1, kind: note, title: "Plant detector bullet 1", body: "Trained an image classifier to flag common leaf diseases from phone photos using transfer learning and computer vision."}
+  - {evidence_id: ev-plant-cv-2, kind: note, title: "Plant detector bullet 2", body: "Built a small labeling tool to clean the training set and track which classes were underrepresented."}
+  - {evidence_id: ev-weather-1, kind: note, title: "Weather forecasting bullet 1", body: "Built machine learning models on public sensor data to forecast next-day rainfall for the club's weather dashboard."}
+  - {evidence_id: ev-weather-2, kind: note, title: "Weather forecasting bullet 2", body: "Performed data cleaning and feature engineering on time-series sensor data to improve predictive performance."}
+  - {evidence_id: ev-robotics-1, kind: note, title: "Robotics leadership bullet", body: "Led a 12-person software team; built the navigation stack, a simulation pipeline, and automated tests for the competition robot."}
+  - {evidence_id: ev-hackathon-1, kind: note, title: "Hackathon bullet", body: "Coordinated a weekend hackathon with three faculty judges and 120+ participants."}
+  - {evidence_id: ev-tutoring-1, kind: note, title: "Coding club bullet 1", body: "Designed a club curriculum, taught 60+ members programming basics, and led teams that shipped 6 small games."}
+  - {evidence_id: ev-tutoring-2, kind: note, title: "Coding club bullet 2", body: "Organized coding nights across 3 schools and published a puzzle game with 1,500+ web plays."}
+  - {evidence_id: ev-tutorconnect-1, kind: note, title: "TutorConnect bullet 1", body: "Built a peer-tutoring platform using React, Node.js/Express, and PostgreSQL; grew to 700+ users across 9 schools."}
+  - {evidence_id: ev-tutorconnect-2, kind: note, title: "TutorConnect bullet 2", body: "Recruited 25 volunteer tutors and secured a grant from 1 local foundation."}
+  - {evidence_id: ev-skill-python, kind: note, title: "Skills section", body: "Python"}
+  - {evidence_id: ev-skill-java, kind: note, title: "Skills section", body: "Java"}
+  - {evidence_id: ev-skill-cpp, kind: note, title: "Skills section", body: "C++"}
+  - {evidence_id: ev-skill-sql, kind: note, title: "Skills section", body: "SQL"}
+  - {evidence_id: ev-skill-javascript, kind: note, title: "Skills section", body: "JavaScript"}
+  - {evidence_id: ev-skill-pytorch, kind: note, title: "Skills section", body: "PyTorch"}
+  - {evidence_id: ev-skill-numpy, kind: note, title: "Skills section", body: "NumPy"}
+  - {evidence_id: ev-skill-pandas, kind: note, title: "Skills section", body: "Pandas"}
+  - {evidence_id: ev-skill-sklearn, kind: note, title: "Skills section", body: "scikit-learn"}
+  - {evidence_id: ev-skill-rag, kind: note, title: "Skills section", body: "RAG"}
+  - {evidence_id: ev-skill-git, kind: note, title: "Skills section", body: "Git"}
+  - {evidence_id: ev-skill-docker, kind: note, title: "Skills section", body: "Docker"}
+  - {evidence_id: ev-skill-linux, kind: note, title: "Skills section", body: "Linux"}
+  - {evidence_id: ev-skill-fastapi, kind: note, title: "Skills section", body: "FastAPI"}
+  - {evidence_id: ev-skill-cloud, kind: note, title: "Skills section", body: "GCP"}
+  - {evidence_id: ev-skill-postgresql, kind: note, title: "Skills section", body: "PostgreSQL"}
+  - {evidence_id: ev-skill-react, kind: note, title: "Skills section", body: "React"}
+  - {evidence_id: ev-skill-nodejs, kind: note, title: "Skills section", body: "Node.js"}
